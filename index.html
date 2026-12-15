@@ -1,0 +1,1248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>Archana S. Nair — Digital Marketer &amp; WordPress Developer</title>
+  <meta name="description" content="Archana S. Nair – Digital Marketer and WordPress Developer. SEO, social media marketing, search engine marketing and WordPress development.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <!-- Font Awesome 6 (Free) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+  <!-- Site styles -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header" role="banner">
+    <div class="header-container">
+
+      <!-- Text-based Logo (clickable → Home) -->
+      <a href="#hero" class="logo" aria-label="Archana S. Nair — Home">
+        <span class="logo-text">Archana</span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="nav-menu" role="navigation" aria-label="Main navigation">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </nav>
+
+      <!-- Desktop Social Icons (Instagram & LinkedIn) -->
+      <div class="social-icons desktop-social" aria-label="Social media links">
+        <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+          <i class="fab fa-instagram"></i>
+        </a>
+        <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+      </div>
+
+      <!-- Mobile Hamburger Button -->
+      <button class="mobile-toggle" id="mobileToggleBtn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="offcanvasMenu">
+        <i class="fas fa-bars"></i>
+      </button>
+
+    </div>
+  </header>
+
+  <!-- ===== OFF-CANVAS MENU (mobile) ===== -->
+  <div class="offcanvas-overlay" id="offcanvasOverlay" aria-hidden="true"></div>
+
+  <aside class="offcanvas-menu" id="offcanvasMenu" aria-label="Mobile navigation" role="dialog" aria-modal="true">
+    <!-- Close button -->
+    <div class="offcanvas-header">
+      <button class="offcanvas-close" id="offcanvasCloseBtn" aria-label="Close navigation menu">
+        <i class="fas fa-times"></i>
+      </button>
+    </div>
+
+    <!-- Navigation links -->
+    <ul class="offcanvas-nav" role="navigation" aria-label="Mobile main navigation">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <!-- Social icons -->
+    <div class="offcanvas-social" aria-label="Social media links">
+      <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+        <i class="fab fa-instagram"></i>
+      </a>
+      <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+        <i class="fab fa-linkedin-in"></i>
+      </a>
+    </div>
+  </aside>
+
+  
+  
+
+  
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero" aria-labelledby="hero-heading">
+
+    <!-- Decorative subtle vertical lines -->
+    <span class="hero-decor-line" aria-hidden="true"></span>
+    <span class="hero-decor-line hero-decor-line--right" aria-hidden="true"></span>
+
+    <div class="hero-content">
+
+      <!-- Introductory text -->
+      <p class="hero-intro">Hi, I'm Archana S. Nair</p>
+
+      <!-- Main headline with highlighted "Drive Growth" -->
+      <h1 class="hero-headline" id="hero-heading">
+        Building Digital Experiences That
+        <span class="accent">Drive Growth</span>
+      </h1>
+
+      <!-- Description paragraph -->
+      <p class="hero-description">
+        I'm a Digital Marketer and WordPress Developer passionate about helping brands
+        build a strong online presence through strategic marketing, creative design
+        and performance-driven digital solutions.
+      </p>
+
+      <!-- CTA Buttons -->
+      <div class="hero-cta">
+        <a href="#portfolio" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-secondary">Let's Connect</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section class="services" id="services" aria-labelledby="services-heading">
+    <div class="services-inner">
+
+      <!-- Section Header -->
+      <header class="services-header">
+        <p class="services-eyebrow">What I Do</p>
+        <h2 class="services-title" id="services-heading">
+          Services <span class="accent">I Offer</span>
+        </h2>
+        <p class="services-description">
+          Helping businesses grow online through strategic digital marketing,
+          search engine optimisation and creative web solutions.
+        </p>
+      </header>
+
+      <!-- Services Grid -->
+      <div class="services-grid">
+
+        <!-- Card 1: SEO -->
+        <article class="service-card">
+          <div class="service-card__media">
+            <img
+              src="https://images.unsplash.com/photo-1571679654681-ba01b1e7c5b5?auto=format&fit=crop&w=900&q=80"
+              alt="Search Engine Optimization analytics dashboard with keyword rankings"
+              loading="lazy"
+              width="900"
+              height="563"
+            >
+          </div>
+          <div class="service-card__body">
+            <h3 class="service-card__title">Search Engine Optimization (SEO)</h3>
+            <p class="service-card__text">
+              Improve your website's visibility on search engines through keyword
+              research, on-page SEO, technical SEO and content optimisation to
+              attract organic traffic.
+            </p>
+          </div>
+        </article>
+
+        <!-- Card 2: SMM -->
+        <article class="service-card">
+          <div class="service-card__media">
+            <img
+              src="https://images.unsplash.com/photo-1611926653458-09294b3142bf?auto=format&fit=crop&w=900&q=80"
+              alt="Social media marketing content planning on a smartphone and laptop"
+              loading="lazy"
+              width="900"
+              height="563"
+            >
+          </div>
+          <div class="service-card__body">
+            <h3 class="service-card__title">Social Media Marketing (SMM)</h3>
+            <p class="service-card__text">
+              Build a strong social media presence through engaging content,
+              creative strategies, audience targeting and social media management.
+            </p>
+          </div>
+        </article>
+
+        <!-- Card 3: SEM -->
+        <article class="service-card">
+          <div class="service-card__media">
+            <img
+              src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=80"
+              alt="Paid search advertising performance charts and Google Ads campaign"
+              loading="lazy"
+              width="900"
+              height="563"
+            >
+          </div>
+          <div class="service-card__body">
+            <h3 class="service-card__title">Search Engine Marketing (SEM)</h3>
+            <p class="service-card__text">
+              Reach potential customers through targeted paid advertising campaigns,
+              Google Ads, keyword bidding and performance optimisation.
+            </p>
+          </div>
+        </article>
+
+        <!-- Card 4: WordPress Development -->
+        <article class="service-card">
+          <div class="service-card__media">
+            <img
+              src="https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?auto=format&fit=crop&w=900&q=80"
+              alt="WordPress website development workspace with code and design"
+              loading="lazy"
+              width="900"
+              height="563"
+            >
+          </div>
+          <div class="service-card__body">
+            <h3 class="service-card__title">WordPress Development</h3>
+            <p class="service-card__text">
+              Create modern, responsive and user-friendly websites using WordPress
+              and Elementor, designed to deliver a smooth user experience.
+            </p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PORTFOLIO ===== -->
+  <section class="portfolio" id="portfolio" aria-labelledby="portfolio-heading">
+    <div class="portfolio-inner">
+
+      <!-- Section Header -->
+      <header class="portfolio-header">
+        <p class="portfolio-eyebrow">My Portfolio</p>
+        <h2 class="portfolio-title" id="portfolio-heading">
+          My <span class="accent">Works</span>
+        </h2>
+        <p class="portfolio-subtitle">
+          A collection of my digital marketing projects, creative strategies and design work.
+        </p>
+      </header>
+
+      <!-- Category Tabs -->
+      <div class="portfolio-tabs" role="tablist" aria-label="Portfolio categories">
+        <button class="tab-btn active" role="tab" id="tab-seo" aria-selected="true" aria-controls="panel-seo" data-tab="seo">SEO</button>
+        <button class="tab-btn" role="tab" id="tab-smm" aria-selected="false" aria-controls="panel-smm" data-tab="smm">SMM</button>
+        <button class="tab-btn" role="tab" id="tab-sem" aria-selected="false" aria-controls="panel-sem" data-tab="sem">SEM</button>
+        <button class="tab-btn" role="tab" id="tab-poster" aria-selected="false" aria-controls="panel-poster" data-tab="poster">Poster Designs</button>
+      </div>
+
+      <!-- Panels -->
+      <div class="portfolio-panels">
+
+        <!-- ===== PANEL: SEO ===== -->
+        <div class="tab-panel active" id="panel-seo" role="tabpanel" aria-labelledby="tab-seo">
+          <div class="project-grid">
+
+            <article class="project-card">
+              <div class="project-card__media">
+                <span class="project-card__badge">SEO</span>
+                <img src="https://images.unsplash.com/photo-1571679654681-ba01b1e7c5b5?auto=format&fit=crop&w=900&q=80" alt="Keyword research and SEO analytics" loading="lazy" width="900" height="563">
+              </div>
+              <div class="project-card__body">
+                <h3 class="project-card__title">Keyword Research</h3>
+                <p class="project-card__text">
+                  Strategic keyword research to identify relevant search terms and improve organic search opportunities.
+                </p>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-card__media">
+                <span class="project-card__badge">SEO</span>
+                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=80" alt="Website SEO optimisation" loading="lazy" width="900" height="563">
+              </div>
+              <div class="project-card__body">
+                <h3 class="project-card__title">On-Page SEO</h3>
+                <p class="project-card__text">
+                  Website content optimisation, meta titles, meta descriptions and heading structure improvements.
+                </p>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-card__media">
+                <span class="project-card__badge">SEO</span>
+                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=80" alt="Technical SEO audit dashboard" loading="lazy" width="900" height="563">
+              </div>
+              <div class="project-card__body">
+                <h3 class="project-card__title">Technical SEO Audit</h3>
+                <p class="project-card__text">
+                  Website analysis focusing on crawlability, indexing, site speed and core web vitals for better performance.
+                </p>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-card__media">
+                <span class="project-card__badge">SEO</span>
+                <img src="https://images.unsplash.com/photo-1432888622747-4eb9a8efeb07?auto=format&fit=crop&w=900&q=80" alt="Content optimization and link building" loading="lazy" width="900" height="563">
+              </div>
+              <div class="project-card__body">
+                <h3 class="project-card__title">Content &amp; Link Building</h3>
+                <p class="project-card__text">
+                  Content optimisation and quality link building strategies that strengthen authority and organic rankings.
+                </p>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+        <!-- ===== PANEL: SMM ===== -->
+        <div class="tab-panel" id="panel-smm" role="tabpanel" aria-labelledby="tab-smm">
+          <div class="project-grid">
+
+            <article class="project-card">
+              <div class="project-card__media">
+                <span class="project-card__badge">SMM</span>
+                <img src="https://images.unsplash.com/photo-1611926653458-09294b3142bf?auto=format&fit=crop&w=900&q=80" alt="Social media content planning" loading="lazy" width="900" height="563">
+              </div>
+              <div class="project-card__body">
+                <h3 class="project-card__title">Content Calendar Strategy</h3>
+                <p class="project-card__text">
+                  Monthly content calendars designed to keep brands consistent and engaging across social platforms.
+                </p>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-card__media">
+                <span class="project-card__badge">SMM</span>
+                <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=900&q=80" alt="Instagram growth campaign" loading="lazy" width="900" height="563">
+              </div>
+              <div class="project-card__body">
+                <h3 class="project-card__title">Instagram Growth Campaign</h3>
+                <p class="project-card__text">
+                  Creative campaigns built around audience targeting, engagement and organic follower growth.
+                </p>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-card__media">
+                <span class="project-card__badge">SMM</span>
+                <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=900&q=80" alt="Brand storytelling on social media" loading="lazy" width="900" height="563">
+              </div>
+              <div class="project-card__body">
+                <h3 class="project-card__title">Brand Storytelling</h3>
+                <p class="project-card__text">
+                  Story-driven social content that builds trust, personality and a strong emotional connection.
+                </p>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-card__media">
+                <span class="project-card__badge">SMM</span>
+                <img src="https://images.unsplash.com/photo-1432888622747-4eb9a8efeb07?auto=format&fit=crop&w=900&q=80" alt="Social media analytics and reporting" loading="lazy" width="900" height="563">
+              </div>
+              <div class="project-card__body">
+                <h3 class="project-card__title">Social Media Analytics</h3>
+                <p class="project-card__text">
+                  Performance tracking and reporting to refine strategy and improve engagement over time.
+                </p>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+        <!-- ===== PANEL: SEM ===== -->
+        <div class="tab-panel" id="panel-sem" role="tabpanel" aria-labelledby="tab-sem">
+          <div class="project-grid">
+
+            <article class="project-card">
+              <div class="project-card__media">
+                <span class="project-card__badge">SEM</span>
+                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=80" alt="Google Ads campaign management" loading="lazy" width="900" height="563">
+              </div>
+              <div class="project-card__body">
+                <h3 class="project-card__title">Google Ads Campaigns</h3>
+                <p class="project-card__text">
+                  Targeted paid search campaigns designed to capture high-intent customers and drive conversions.
+                </p>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-card__media">
+                <span class="project-card__badge">SEM</span>
+                <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=900&q=80" alt="Keyword bidding and performance optimisation" loading="lazy" width="900" height="563">
+              </div>
+              <div class="project-card__body">
+                <h3 class="project-card__title">Keyword Bidding Strategy</h3>
+                <p class="project-card__text">
+                  Smart bidding and keyword optimisation to maximise ad performance and lower acquisition cost.
+                </p>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-card__media">
+                <span class="project-card__badge">SEM</span>
+                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=80" alt="Conversion tracking and performance reporting" loading="lazy" width="900" height="563">
+              </div>
+              <div class="project-card__body">
+                <h3 class="project-card__title">Conversion Tracking</h3>
+                <p class="project-card__text">
+                  Accurate conversion tracking and performance reporting to guide smarter campaign decisions.
+                </p>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-card__media">
+                <span class="project-card__badge">SEM</span>
+                <img src="https://images.unsplash.com/photo-1432888622747-4eb9a8efeb07?auto=format&fit=crop&w=900&q=80" alt="Landing page optimisation" loading="lazy" width="900" height="563">
+              </div>
+              <div class="project-card__body">
+                <h3 class="project-card__title">Landing Page Optimisation</h3>
+                <p class="project-card__text">
+                  Conversion-focused landing pages that align with ad messaging and improve campaign ROI.
+                </p>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+        <!-- ===== PANEL: POSTER DESIGNS ===== -->
+        <div class="tab-panel" id="panel-poster" role="tabpanel" aria-labelledby="tab-poster">
+          <div class="project-grid">
+
+            <article class="project-card">
+              <div class="project-card__media">
+                <span class="project-card__badge">Poster</span>
+                <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=900&q=80" alt="Social media promotional poster design" loading="lazy" width="900" height="563">
+              </div>
+              <div class="project-card__body">
+                <h3 class="project-card__title">Social Media Posters</h3>
+                <p class="project-card__text">
+                  Eye-catching promotional posters designed for Instagram, Facebook and LinkedIn campaigns.
+                </p>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-card__media">
+                <span class="project-card__badge">Poster</span>
+                <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=900&q=80" alt="Festival and event poster design" loading="lazy" width="900" height="563">
+              </div>
+              <div class="project-card__body">
+                <h3 class="project-card__title">Festival &amp; Event Posters</h3>
+                <p class="project-card__text">
+                  Creative seasonal and event posters that capture attention and communicate offers clearly.
+                </p>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-card__media">
+                <span class="project-card__badge">Poster</span>
+                <img src="https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?auto=format&fit=crop&w=900&q=80" alt="Brand awareness poster design" loading="lazy" width="900" height="563">
+              </div>
+              <div class="project-card__body">
+                <h3 class="project-card__title">Brand Awareness Posters</h3>
+                <p class="project-card__text">
+                  Clean, on-brand poster designs that reinforce identity and strengthen brand recall.
+                </p>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-card__media">
+                <span class="project-card__badge">Poster</span>
+                <img src="https://images.unsplash.com/photo-1571679654681-ba01b1e7c5b5?auto=format&fit=crop&w=900&q=80" alt="Product launch poster design" loading="lazy" width="900" height="563">
+              </div>
+              <div class="project-card__body">
+                <h3 class="project-card__title">Product Launch Posters</h3>
+                <p class="project-card__text">
+                  High-impact posters for product launches and offers, crafted to drive clicks and sales.
+                </p>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+      </div><!-- /panels -->
+
+    </div>
+  </section>
+
+  
+  
+
+  <!-- ===== ABOUT ME SECTION ONLY ===== -->
+  <section class="about" id="about" aria-labelledby="about-heading">
+    <div class="about-inner">
+
+      <!-- Section Header -->
+      <header class="about-header">
+        <p class="about-eyebrow">Get To Know Me</p>
+        <h2 class="about-title" id="about-heading">
+          About <span class="accent">Me</span>
+        </h2>
+      </header>
+
+      <!-- Two Column Grid -->
+      <div class="about-grid">
+
+        <!-- LEFT: Portrait -->
+        <div class="about-visual">
+          <div class="about-portrait">
+            <img
+              src="IMG/ARCHANA.PNG"
+              alt="Archana S. Nair — Digital Marketer and WordPress Developer"
+              loading="lazy"
+              width="800"
+              height="1000"
+            >
+          </div>
+        </div>
+
+        <!-- RIGHT: Content -->
+        <div class="about-content">
+
+          <h3 class="about-intro">
+            Hello, I'm <span class="accent">Archana S. Nair</span>
+          </h3>
+
+          <div class="about-text">
+            <p>
+              I'm a passionate <strong>Digital Marketer and WordPress Developer</strong>
+              interested in helping businesses establish and grow their online presence.
+            </p>
+
+            <p>
+              My journey in digital marketing has allowed me to explore different areas
+              of the digital world, including <strong>Search Engine Optimization</strong>,
+              <strong>Social Media Marketing</strong>, <strong>Search Engine Marketing</strong>
+              and <strong>WordPress website development</strong>.
+            </p>
+
+            <p>
+              I enjoy combining creativity with strategic thinking to develop meaningful
+              digital solutions. From improving website visibility through SEO to creating
+              engaging social media strategies and building responsive WordPress websites,
+              I focus on delivering quality work and continuously improving my skills.
+            </p>
+
+            <p>
+              I'm always eager to learn new technologies, explore innovative marketing
+              strategies and take on opportunities that help me grow professionally.
+            </p>
+          </div>
+
+          <!-- Skills / Expertise -->
+          <div class="about-skills">
+            <p class="about-skills-label">Core Expertise</p>
+            <div class="skills-tags" role="list" aria-label="Core skills">
+              <span class="skill-tag" role="listitem">
+                <i class="fas fa-star" aria-hidden="true"></i>
+                SEO
+              </span>
+              <span class="skill-tag" role="listitem">
+                <i class="fas fa-star" aria-hidden="true"></i>
+                Social Media Marketing
+              </span>
+              <span class="skill-tag" role="listitem">
+                <i class="fas fa-star" aria-hidden="true"></i>
+                Search Engine Marketing
+              </span>
+              <span class="skill-tag" role="listitem">
+                <i class="fas fa-star" aria-hidden="true"></i>
+                WordPress Development
+              </span>
+              <span class="skill-tag" role="listitem">
+                <i class="fas fa-star" aria-hidden="true"></i>
+                Google Ads
+              </span>
+              <span class="skill-tag" role="listitem">
+                <i class="fas fa-star" aria-hidden="true"></i>
+                Meta Ads
+              </span>
+              <span class="skill-tag" role="listitem">
+                <i class="fas fa-star" aria-hidden="true"></i>
+                Elementor
+              </span>
+              <span class="skill-tag" role="listitem">
+                <i class="fas fa-star" aria-hidden="true"></i>
+                Content Optimization
+              </span>
+            </div>
+          </div>
+
+        </div><!-- /about-content -->
+
+      </div><!-- /about-grid -->
+
+    </div>
+  </section>
+
+  <!-- ===== TOOLS I USE SECTION ONLY ===== -->
+  <section class="tools" id="tools" aria-labelledby="tools-heading">
+    <div class="tools-inner">
+
+      <!-- Section Header -->
+      <header class="tools-header">
+        <p class="tools-eyebrow">My Toolkit</p>
+        <h2 class="tools-title" id="tools-heading">
+          Tools <span class="accent">I Use</span>
+        </h2>
+        <p class="tools-subtitle">
+          Exploring powerful digital tools to create, optimise and manage digital experiences.
+        </p>
+      </header>
+
+    </div>
+
+    <!-- Carousel (full-bleed) -->
+    <div class="tools-carousel" id="toolsCarousel" aria-label="Digital tools carousel">
+      <div class="tools-track" id="toolsTrack">
+
+        <!-- Tool 1: Google Analytics 4 -->
+        <div class="tool-card">
+          <div class="tool-card__icon">
+            <img src="https://www.gstatic.com/images/branding/product/2x/analytics_96dp.png" alt="Google Analytics 4 logo" loading="lazy" width="64" height="64">
+          </div>
+          <span class="tool-card__name">Google Analytics 4</span>
+        </div>
+
+        <!-- Tool 2: Google Search Console -->
+        <div class="tool-card">
+          <div class="tool-card__icon">
+            <img src="https://www.gstatic.com/images/branding/product/2x/search_console_96dp.png" alt="Google Search Console logo" loading="lazy" width="64" height="64">
+          </div>
+          <span class="tool-card__name">Google Search Console</span>
+        </div>
+
+        <!-- Tool 3: Google Ads -->
+        <div class="tool-card">
+          <div class="tool-card__icon">
+            <img src="https://www.gstatic.com/images/branding/product/2x/google_ads_96dp.png" alt="Google Ads logo" loading="lazy" width="64" height="64">
+          </div>
+          <span class="tool-card__name">Google Ads</span>
+        </div>
+
+        <!-- Tool 4: Meta Business Suite -->
+        <div class="tool-card">
+          <div class="tool-card__icon">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Meta_Platforms_Inc._logo.svg/512px-Meta_Platforms_Inc._logo.svg.png" alt="Meta Business Suite logo" loading="lazy" width="64" height="64">
+          </div>
+          <span class="tool-card__name">Meta Business Suite</span>
+        </div>
+
+        <!-- Tool 5: Canva -->
+        <div class="tool-card">
+          <div class="tool-card__icon">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Canva_icon_2021.svg/512px-Canva_icon_2021.svg.png" alt="Canva logo" loading="lazy" width="64" height="64">
+          </div>
+          <span class="tool-card__name">Canva</span>
+        </div>
+
+        <!-- Tool 6: WordPress -->
+        <div class="tool-card">
+          <div class="tool-card__icon">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/WordPress_blue_logo.svg/512px-WordPress_blue_logo.svg.png" alt="WordPress logo" loading="lazy" width="64" height="64">
+          </div>
+          <span class="tool-card__name">WordPress</span>
+        </div>
+
+        <!-- Tool 7: Elementor -->
+        <div class="tool-card">
+          <div class="tool-card__icon">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Elementor_logo.svg/512px-Elementor_logo.svg.png" alt="Elementor logo" loading="lazy" width="64" height="64">
+          </div>
+          <span class="tool-card__name">Elementor</span>
+        </div>
+
+        <!-- Tool 8: Google Keyword Planner -->
+        <div class="tool-card">
+          <div class="tool-card__icon">
+            <img src="https://www.gstatic.com/images/branding/product/2x/keyword_planner_96dp.png" alt="Google Keyword Planner logo" loading="lazy" width="64" height="64">
+          </div>
+          <span class="tool-card__name">Google Keyword Planner</span>
+        </div>
+
+      </div>
+    </div>
+
+  </section>
+
+  
+  
+
+  <!-- ===== ACHIEVEMENTS & CERTIFICATIONS SECTION ONLY ===== -->
+  <section class="certifications" id="certifications" aria-labelledby="certifications-heading">
+    <div class="certifications-inner">
+
+      <!-- Section Header -->
+      <header class="certifications-header">
+        <p class="certifications-eyebrow">My Milestones</p>
+        <h2 class="certifications-title" id="certifications-heading">
+          Achievements &amp; <span class="accent">Certifications</span>
+        </h2>
+        <p class="certifications-subtitle">
+          Recognising my learning journey, professional development and achievements.
+        </p>
+      </header>
+
+      <!-- Certificates Grid -->
+      <div class="certifications-grid">
+
+        <!-- ===== CERTIFICATE 1 =====
+             To replace this certificate image, change the `src` of the <img> below.
+             (e.g. src="images/certificates/digital-marketing.jpg") -->
+        <article class="cert-card">
+          <button class="cert-card__media" type="button"
+                  data-lightbox-src="https://placehold.co/1200x900/0F1D3A/D6B46A?text=Digital+Marketing+Certificate&font=montserrat"
+                  data-lightbox-title="Digital Marketing Certification"
+                  data-lightbox-org="Training Institute"
+                  aria-label="View Digital Marketing Certification certificate in larger size">
+            <img
+              src="https://placehold.co/800x600/0F1D3A/D6B46A?text=Digital+Marketing+Certificate&font=montserrat"
+              alt="Digital Marketing Certification certificate"
+              loading="lazy"
+              width="800"
+              height="600"
+            >
+            <span class="cert-card__zoom-hint" aria-hidden="true">
+              <i class="fas fa-expand"></i>
+            </span>
+          </button>
+          <div class="cert-card__body">
+            <h3 class="cert-card__title">Digital Marketing Certification</h3>
+            <p class="cert-card__org"><i class="fas fa-award" aria-hidden="true"></i> Training Institute</p>
+            <p class="cert-card__text">
+              Certification demonstrating knowledge of digital marketing fundamentals and online marketing strategies.
+            </p>
+          </div>
+        </article>
+
+        <!-- ===== CERTIFICATE 2 ===== -->
+        <article class="cert-card">
+          <button class="cert-card__media" type="button"
+                  data-lightbox-src="https://placehold.co/1200x900/0F1D3A/D6B46A?text=SEO+Certification&font=montserrat"
+                  data-lightbox-title="Search Engine Optimization (SEO)"
+                  data-lightbox-org="Training Institute"
+                  aria-label="View Search Engine Optimization certificate in larger size">
+            <img
+              src="https://placehold.co/800x600/0F1D3A/D6B46A?text=SEO+Certification&font=montserrat"
+              alt="Search Engine Optimization (SEO) certificate"
+              loading="lazy"
+              width="800"
+              height="600"
+            >
+            <span class="cert-card__zoom-hint" aria-hidden="true">
+              <i class="fas fa-expand"></i>
+            </span>
+          </button>
+          <div class="cert-card__body">
+            <h3 class="cert-card__title">Search Engine Optimization (SEO)</h3>
+            <p class="cert-card__org"><i class="fas fa-award" aria-hidden="true"></i> Training Institute</p>
+            <p class="cert-card__text">
+              Training in keyword research, on-page SEO, technical SEO and organic search optimisation.
+            </p>
+          </div>
+        </article>
+
+        <!-- ===== CERTIFICATE 3 ===== -->
+        <article class="cert-card">
+          <button class="cert-card__media" type="button"
+                  data-lightbox-src="https://placehold.co/1200x900/0F1D3A/D6B46A?text=Social+Media+Marketing&font=montserrat"
+                  data-lightbox-title="Social Media Marketing"
+                  data-lightbox-org="Training Institute"
+                  aria-label="View Social Media Marketing certificate in larger size">
+            <img
+              src="https://placehold.co/800x600/0F1D3A/D6B46A?text=Social+Media+Marketing&font=montserrat"
+              alt="Social Media Marketing certificate"
+              loading="lazy"
+              width="800"
+              height="600"
+            >
+            <span class="cert-card__zoom-hint" aria-hidden="true">
+              <i class="fas fa-expand"></i>
+            </span>
+          </button>
+          <div class="cert-card__body">
+            <h3 class="cert-card__title">Social Media Marketing</h3>
+            <p class="cert-card__org"><i class="fas fa-award" aria-hidden="true"></i> Training Institute</p>
+            <p class="cert-card__text">
+              Learning social media strategies, content planning, audience engagement and brand development.
+            </p>
+          </div>
+        </article>
+
+        <!-- ===== CERTIFICATE 4 ===== -->
+        <article class="cert-card">
+          <button class="cert-card__media" type="button"
+                  data-lightbox-src="https://placehold.co/1200x900/0F1D3A/D6B46A?text=Google+Ads+Certification&font=montserrat"
+                  data-lightbox-title="Google Ads Certification"
+                  data-lightbox-org="Google / Training Institute"
+                  aria-label="View Google Ads Certification certificate in larger size">
+            <img
+              src="https://placehold.co/800x600/0F1D3A/D6B46A?text=Google+Ads+Certification&font=montserrat"
+              alt="Google Ads Certification certificate"
+              loading="lazy"
+              width="800"
+              height="600"
+            >
+            <span class="cert-card__zoom-hint" aria-hidden="true">
+              <i class="fas fa-expand"></i>
+            </span>
+          </button>
+          <div class="cert-card__body">
+            <h3 class="cert-card__title">Google Ads Certification</h3>
+            <p class="cert-card__org"><i class="fas fa-award" aria-hidden="true"></i> Google / Training Institute</p>
+            <p class="cert-card__text">
+              Knowledge of paid search advertising, campaign creation, keyword targeting and campaign optimisation.
+            </p>
+          </div>
+        </article>
+
+        <!-- ===== CERTIFICATE 5 ===== -->
+        <article class="cert-card">
+          <button class="cert-card__media" type="button"
+                  data-lightbox-src="https://placehold.co/1200x900/0F1D3A/D6B46A?text=WordPress+Development&font=montserrat"
+                  data-lightbox-title="WordPress Development"
+                  data-lightbox-org="Training Institute"
+                  aria-label="View WordPress Development certificate in larger size">
+            <img
+              src="https://placehold.co/800x600/0F1D3A/D6B46A?text=WordPress+Development&font=montserrat"
+              alt="WordPress Development certificate"
+              loading="lazy"
+              width="800"
+              height="600"
+            >
+            <span class="cert-card__zoom-hint" aria-hidden="true">
+              <i class="fas fa-expand"></i>
+            </span>
+          </button>
+          <div class="cert-card__body">
+            <h3 class="cert-card__title">WordPress Development</h3>
+            <p class="cert-card__org"><i class="fas fa-award" aria-hidden="true"></i> Training Institute</p>
+            <p class="cert-card__text">
+              Practical knowledge of WordPress website development, Elementor and responsive website design.
+            </p>
+          </div>
+        </article>
+
+        <!-- ===== CERTIFICATE 6 ===== -->
+        <article class="cert-card">
+          <button class="cert-card__media" type="button"
+                  data-lightbox-src="https://placehold.co/1200x900/0F1D3A/D6B46A?text=Professional+Achievement&font=montserrat"
+                  data-lightbox-title="Professional Achievement"
+                  data-lightbox-org="Relevant Organisation"
+                  aria-label="View Professional Achievement certificate in larger size">
+            <img
+              src="https://placehold.co/800x600/0F1D3A/D6B46A?text=Professional+Achievement&font=montserrat"
+              alt="Professional Achievement certificate"
+              loading="lazy"
+              width="800"
+              height="600"
+            >
+            <span class="cert-card__zoom-hint" aria-hidden="true">
+              <i class="fas fa-expand"></i>
+            </span>
+          </button>
+          <div class="cert-card__body">
+            <h3 class="cert-card__title">Professional Achievement</h3>
+            <p class="cert-card__org"><i class="fas fa-award" aria-hidden="true"></i> Relevant Organisation</p>
+            <p class="cert-card__text">
+              A recognition of professional development, practical learning or an important achievement.
+            </p>
+          </div>
+        </article>
+
+      </div><!-- /grid -->
+
+    </div>
+  </section>
+
+  <!-- ===== LIGHTBOX ===== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Certificate enlarged view" aria-hidden="true">
+    <div class="lightbox__content">
+      <button class="lightbox__close" id="lightboxClose" type="button" aria-label="Close enlarged certificate view">
+        <i class="fas fa-times"></i>
+      </button>
+      <div class="lightbox__image-wrap">
+        <img class="lightbox__image" id="lightboxImage" src="" alt="Certificate enlarged view">
+      </div>
+      <p class="lightbox__caption" id="lightboxCaption">
+        <span id="lightboxTitle"></span>
+        <small id="lightboxOrg"></small>
+      </p>
+    </div>
+  </div>
+
+  
+  
+
+  <!-- ===== FAQ ===== -->
+  <section class="faq" id="faq" aria-labelledby="faq-heading">
+    <div class="faq-inner">
+
+      <!-- Section Header -->
+      <header class="faq-header">
+        <p class="faq-eyebrow">Got Questions?</p>
+        <h2 class="faq-title" id="faq-heading">
+          Frequently Asked <span class="accent">Questions</span>
+        </h2>
+        <p class="faq-subtitle">
+          Find answers to common questions about my services and work.
+        </p>
+      </header>
+
+      <!-- FAQ List -->
+      <div class="faq-list" role="list">
+
+        <!-- FAQ 1 -->
+        <div class="faq-item" role="listitem">
+          <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-1" id="faq-question-1">
+            <span class="faq-question__text">What digital marketing services do you offer?</span>
+            <span class="faq-question__icon" aria-hidden="true"><i class="fas fa-plus"></i></span>
+          </button>
+          <div class="faq-answer" id="faq-answer-1" role="region" aria-labelledby="faq-question-1">
+            <div class="faq-answer__inner">
+              <p class="faq-answer__text">
+                I offer SEO, Social Media Marketing (SMM), Search Engine Marketing (SEM),
+                Google Ads, Meta Ads and WordPress website development services to help
+                businesses strengthen their online presence.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="faq-item" role="listitem">
+          <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-2" id="faq-question-2">
+            <span class="faq-question__text">Why is SEO important for my business?</span>
+            <span class="faq-question__icon" aria-hidden="true"><i class="fas fa-plus"></i></span>
+          </button>
+          <div class="faq-answer" id="faq-answer-2" role="region" aria-labelledby="faq-question-2">
+            <div class="faq-answer__inner">
+              <p class="faq-answer__text">
+                SEO helps improve your website's visibility on search engines, attract
+                relevant organic traffic and create opportunities to reach potential
+                customers who are searching for your products or services.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="faq-item" role="listitem">
+          <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-3" id="faq-question-3">
+            <span class="faq-question__text">Do you develop responsive WordPress websites?</span>
+            <span class="faq-question__icon" aria-hidden="true"><i class="fas fa-plus"></i></span>
+          </button>
+          <div class="faq-answer" id="faq-answer-3" role="region" aria-labelledby="faq-question-3">
+            <div class="faq-answer__inner">
+              <p class="faq-answer__text">
+                Yes! I work with WordPress and Elementor to create modern, user-friendly
+                and responsive websites that provide a smooth browsing experience across
+                desktop, tablet and mobile devices.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="faq-item" role="listitem">
+          <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-4" id="faq-question-4">
+            <span class="faq-question__text">Do you manage social media accounts?</span>
+            <span class="faq-question__icon" aria-hidden="true"><i class="fas fa-plus"></i></span>
+          </button>
+          <div class="faq-answer" id="faq-answer-4" role="region" aria-labelledby="faq-question-4">
+            <div class="faq-answer__inner">
+              <p class="faq-answer__text">
+                I work on social media marketing strategies, content planning, creative
+                ideas and audience engagement to help businesses build a stronger social
+                media presence and connect meaningfully with their audience.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 5 -->
+        <div class="faq-item" role="listitem">
+          <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-5" id="faq-question-5">
+            <span class="faq-question__text">Do you work with Google Ads and Meta Ads?</span>
+            <span class="faq-question__icon" aria-hidden="true"><i class="fas fa-plus"></i></span>
+          </button>
+          <div class="faq-answer" id="faq-answer-5" role="region" aria-labelledby="faq-question-5">
+            <div class="faq-answer__inner">
+              <p class="faq-answer__text">
+                Yes. I create and optimise paid advertising campaigns on Google Ads and
+                Meta Ads, including keyword targeting, audience setup, ad copy and
+                performance tracking to help businesses reach the right customers.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 6 -->
+        <div class="faq-item" role="listitem">
+          <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-6" id="faq-question-6">
+            <span class="faq-question__text">How can we get started working together?</span>
+            <span class="faq-question__icon" aria-hidden="true"><i class="fas fa-plus"></i></span>
+          </button>
+          <div class="faq-answer" id="faq-answer-6" role="region" aria-labelledby="faq-question-6">
+            <div class="faq-answer__inner">
+              <p class="faq-answer__text">
+                Simply reach out through the contact section with a brief description of
+                your business and goals. I'll review your requirements and get back to
+                you with a clear plan and the next steps.
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /faq-list -->
+
+    </div>
+  </section>
+
+  
+  
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact" id="contact" aria-labelledby="contact-heading">
+    <div class="contact-inner">
+
+      <!-- Section Header -->
+      <header class="contact-header">
+        <p class="contact-eyebrow">Get In Touch</p>
+        <h2 class="contact-title" id="contact-heading">
+          Let's Work <span class="accent">Together</span>
+        </h2>
+        <p class="contact-subtitle">
+          Have a project in mind or looking for digital marketing support? I'd love to hear from you.
+        </p>
+      </header>
+
+      <!-- Two-column contact card -->
+      <div class="contact-card">
+
+        <!-- ===== LEFT: CONTACT INFO ===== -->
+        <div class="contact-info">
+          <h3 class="contact-info__heading">Contact Information</h3>
+
+          <ul class="contact-info__list">
+
+            <!-- Phone -->
+            <li class="contact-info__item">
+              <span class="contact-info__icon" aria-hidden="true">
+                <i class="fas fa-phone-alt"></i>
+              </span>
+              <div class="contact-info__content">
+                <span class="contact-info__label">Phone</span>
+                <!-- Replace with your phone number in both the href and the text -->
+                <a href="tel:+910000000000" class="contact-info__link">+91 00000 00000</a>
+              </div>
+            </li>
+
+            <!-- Email -->
+            <li class="contact-info__item">
+              <span class="contact-info__icon" aria-hidden="true">
+                <i class="fas fa-envelope"></i>
+              </span>
+              <div class="contact-info__content">
+                <span class="contact-info__label">Email</span>
+                <!-- Replace with your email address in both the href and the text -->
+                <a href="mailto:hello@example.com" class="contact-info__link">hello@example.com</a>
+              </div>
+            </li>
+
+            <!-- Social media -->
+            <li class="contact-info__item">
+              <span class="contact-info__icon" aria-hidden="true">
+                <i class="fas fa-share-alt"></i>
+              </span>
+              <div class="contact-info__content">
+                <span class="contact-info__label">Social Media</span>
+                <div class="contact-social">
+                  <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer"
+                     class="contact-social__link" aria-label="Instagram">
+                    <i class="fab fa-instagram" aria-hidden="true"></i>
+                  </a>
+                  <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer"
+                     class="contact-social__link" aria-label="LinkedIn">
+                    <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+                  </a>
+                </div>
+              </div>
+            </li>
+
+          </ul>
+
+          <!-- Short message -->
+          <p class="contact-info__message">
+            Let's connect and create something meaningful together.
+          </p>
+        </div>
+
+        <!-- ===== RIGHT: CONTACT FORM ===== -->
+        <div class="contact-form-wrap">
+          <h3 class="contact-form__heading">Send Me a Message</h3>
+
+          <form class="contact-form" id="contactForm" novalidate>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fullName" class="form-label">Full Name</label>
+                <input type="text" id="fullName" name="fullName" class="form-control"
+                       placeholder="Enter your name" autocomplete="name" required>
+              </div>
+
+              <div class="form-group">
+                <label for="phone" class="form-label">Phone Number</label>
+                <input type="tel" id="phone" name="phone" class="form-control"
+                       placeholder="Enter your phone number" autocomplete="tel">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="email" class="form-label">Email Address</label>
+              <input type="email" id="email" name="email" class="form-control"
+                     placeholder="Enter your email address" autocomplete="email" required>
+            </div>
+
+            <div class="form-group">
+              <label for="subject" class="form-label">Subject</label>
+              <input type="text" id="subject" name="subject" class="form-control"
+                     placeholder="What is this regarding?">
+            </div>
+
+            <div class="form-group">
+              <label for="message" class="form-label">Message</label>
+              <textarea id="message" name="message" class="form-control"
+                        placeholder="Tell me about your project..." required></textarea>
+            </div>
+
+            <button type="submit" class="form-submit">
+              <i class="fas fa-paper-plane" aria-hidden="true"></i>
+              Send Message
+            </button>
+
+            <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
+
+          </form>
+        </div>
+
+      </div><!-- /contact-card -->
+
+    </div>
+  </section>
+
+  
+  
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" id="footer" role="contentinfo">
+    <div class="footer-inner">
+
+      <!-- Four-column grid -->
+      <div class="footer-grid">
+
+        <!-- ===== COLUMN 1: BRAND ===== -->
+        <div class="footer-brand">
+          <a href="#hero" class="footer-logo" aria-label="Archana — Home">Archana</a>
+          <span class="footer-tagline">Digital Marketer &amp; WordPress Developer</span>
+          <p class="footer-description">
+            Helping businesses build a strong digital presence through strategic
+            marketing, creative solutions and modern web development.
+          </p>
+          <div class="footer-social" aria-label="Social media">
+            <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer"
+               class="footer-social__link" aria-label="Instagram">
+              <i class="fab fa-instagram" aria-hidden="true"></i>
+            </a>
+            <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer"
+               class="footer-social__link" aria-label="LinkedIn">
+              <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- ===== COLUMN 2: QUICK LINKS ===== -->
+        <nav class="footer-column" aria-label="Quick links">
+          <h3 class="footer-heading">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="#hero" class="footer-link">Home</a></li>
+            <li><a href="#services" class="footer-link">Services</a></li>
+            <li><a href="#portfolio" class="footer-link">Portfolio</a></li>
+            <li><a href="#about" class="footer-link">About</a></li>
+            <li><a href="#contact" class="footer-link">Contact</a></li>
+          </ul>
+        </nav>
+
+        <!-- ===== COLUMN 3: SERVICES ===== -->
+        <nav class="footer-column" aria-label="Services">
+          <h3 class="footer-heading">Services</h3>
+          <ul class="footer-links">
+            <li><a href="#services" class="footer-link">Search Engine Optimization (SEO)</a></li>
+            <li><a href="#services" class="footer-link">Social Media Marketing (SMM)</a></li>
+            <li><a href="#services" class="footer-link">Search Engine Marketing (SEM)</a></li>
+            <li><a href="#services" class="footer-link">WordPress Development</a></li>
+          </ul>
+        </nav>
+
+        <!-- ===== COLUMN 4: RESOURCES ===== -->
+        <nav class="footer-column" aria-label="Explore">
+          <h3 class="footer-heading">Explore</h3>
+          <ul class="footer-links">
+            <li><a href="#portfolio" class="footer-link">My Works</a></li>
+            <li><a href="#certifications" class="footer-link">Achievements &amp; Certifications</a></li>
+            <li><a href="#tools" class="footer-link">Tools I Use</a></li>
+            <li><a href="#faq" class="footer-link">FAQ</a></li>
+          </ul>
+        </nav>
+
+      </div><!-- /footer-grid -->
+
+      <!-- ===== FOOTER BOTTOM ===== -->
+      <div class="footer-bottom">
+        <p class="footer-copy">
+          &copy; 2026 Archana S. Nair. All Rights Reserved.
+        </p>
+        <ul class="footer-legal" aria-label="Legal links">
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="#">Cookie Policy</a></li>
+        </ul>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Site scripts -->
+  <script src="js/script.js"></script>
+</body>
+</html>
